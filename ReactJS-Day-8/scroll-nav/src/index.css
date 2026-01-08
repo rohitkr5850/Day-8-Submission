@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #222;
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar button {
+  margin: 0 10px;
+  padding: 6px 12px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar .active {
+  border-bottom: 2px solid yellow;
+}
+
+.section {
+  height: 100vh;
+  padding-top: 80px;
+  text-align: center;
+  font-size: 32px;
+}
